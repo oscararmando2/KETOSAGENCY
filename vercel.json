@@ -46,6 +46,10 @@
     {
       "source": "/cuenta",
       "destination": "/cuenta/index.html"
+    },
+    {
+      "source": "/ia",
+      "destination": "/ia/index.html"
     }
   ]
 }
